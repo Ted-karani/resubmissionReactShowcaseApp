@@ -5,40 +5,39 @@
 }
 
 body {
-  background-color: #1a1a1a;
-  color: #f0f0f0;
+  background-color: #f5f0eb;
+  color: #2c1a0e;
   font-family: Arial, sans-serif;
   font-size: 16px;
 }
 
-/* navbar */
+
 .navbar {
-  background-color: #111111;
+  background-color: #6b4226;
   display: flex;
   align-items: center;
   padding: 14px 24px;
   gap: 24px;
-  border-bottom: 2px solid #f5c518;
 }
 
 .nav-link {
-  color: #f0f0f0;
+  color: #f5f0eb;
   text-decoration: none;
   font-size: 16px;
 }
 
 .nav-link:hover {
-  color: #f5c518;
+  text-decoration: underline;
 }
 
 .nav-link.active {
   font-weight: bold;
-  color: #f5c518;
+  text-decoration: underline;
 }
 
-/* home page */
+
 .home-page {
-  background-color: #1a1a1a;
+  background-color: #f5f0eb;
   min-height: 80vh;
   display: flex;
   flex-direction: column;
@@ -50,22 +49,22 @@ body {
 
 .home-title {
   font-size: 52px;
-  color: #f5c518;
+  color: #2c1a0e;
   margin-bottom: 16px;
 }
 
 .home-subtitle {
   font-size: 18px;
-  color: #cccccc;
+  color: #6b4226;
   margin-bottom: 10px;
 }
 
 .home-phone {
   font-size: 15px;
-  color: #999999;
+  color: #6b4226;
 }
 
-/* shop page */
+
 .shop-page {
   display: flex;
   min-height: 80vh;
@@ -74,29 +73,29 @@ body {
 .shop-status {
   padding: 40px;
   text-align: center;
-  color: #cccccc;
+  color: #6b4226;
 }
 
 .no-results {
   padding: 40px;
-  color: #cccccc;
+  color: #6b4226;
 }
 
-/* sidebar */
+
 .sidebar {
   width: 200px;
   padding: 20px;
-  border-right: 1px solid #333333;
-  background-color: #111111;
+  border-right: 1px solid #c4a882;
+  background-color: #f5f0eb;
 }
 
 .search-input {
   width: 100%;
   padding: 8px 10px;
   border-radius: 8px;
-  border: 1px solid #f5c518;
-  background-color: #222222;
-  color: #f0f0f0;
+  border: 1px solid #c4a882;
+  background-color: #fff;
+  color: #2c1a0e;
   font-size: 14px;
   margin-bottom: 20px;
 }
@@ -104,7 +103,7 @@ body {
 .filter-title {
   font-weight: bold;
   margin-bottom: 10px;
-  color: #f5c518;
+  color: #2c1a0e;
   font-size: 14px;
 }
 
@@ -114,11 +113,11 @@ body {
   gap: 8px;
   margin-bottom: 8px;
   font-size: 14px;
-  color: #f0f0f0;
+  color: #2c1a0e;
   cursor: pointer;
 }
 
-/* shop main */
+
 .shop-main {
   flex: 1;
   padding: 20px;
@@ -130,43 +129,43 @@ body {
   gap: 16px;
 }
 
-/* product card */
+
 .product-card {
-  background-color: #222222;
+  background-color: #e8ddd4;
   border-radius: 10px;
   padding: 16px;
-  border: 1px solid #333333;
+  border: 1px solid #c4a882;
 }
 
 .card-name {
   font-size: 17px;
   font-weight: bold;
-  color: #f5c518;
+  color: #2c1a0e;
   margin-bottom: 6px;
 }
 
 .card-desc {
   font-size: 13px;
-  color: #cccccc;
+  color: #6b4226;
   margin-bottom: 10px;
 }
 
 .card-origin {
   font-size: 13px;
-  color: #999999;
+  color: #6b4226;
   margin-bottom: 6px;
 }
 
 .card-price {
   font-size: 16px;
   font-weight: bold;
-  color: #f5c518;
+  color: #2c1a0e;
   margin-bottom: 4px;
 }
 
 .card-location {
   font-size: 13px;
-  color: #999999;
+  color: #6b4226;
   margin-bottom: 12px;
 }
 
@@ -176,18 +175,17 @@ body {
 }
 
 .edit-btn {
-  background-color: #f5c518;
-  color: #111111;
+  background-color: #14defd;
+  color: #fff;
   border: none;
   padding: 6px 14px;
   border-radius: 6px;
   cursor: pointer;
   font-size: 13px;
-  font-weight: bold;
 }
 
 .delete-btn {
-  background-color: #cc3333;
+  background-color: #ff0808;
   color: #fff;
   border: none;
   padding: 6px 14px;
@@ -201,7 +199,7 @@ body {
   opacity: 0.85;
 }
 
-/* admin page */
+
 .admin-page {
   padding: 20px;
   max-width: 900px;
@@ -211,11 +209,11 @@ body {
 .admin-status {
   padding: 40px;
   text-align: center;
-  color: #cccccc;
+  color: #6b4226;
 }
 
 .admin-list-title {
-  color: #f5c518;
+  color: #2c1a0e;
   margin-bottom: 16px;
   margin-top: 30px;
 }
@@ -226,19 +224,19 @@ body {
   gap: 16px;
 }
 
-/* coffee form */
+
 .coffee-form {
-  background-color: #222222;
+  background-color: #e8ddd4;
   border-radius: 10px;
   padding: 24px;
-  border: 1px solid #f5c518;
+  border: 1px solid #c4a882;
   max-width: 500px;
   margin: 0 auto;
 }
 
 .form-title {
   text-align: center;
-  color: #f5c518;
+  color: #2c1a0e;
   margin-bottom: 20px;
   font-size: 20px;
 }
@@ -252,7 +250,7 @@ body {
   display: block;
   margin-bottom: 6px;
   font-size: 14px;
-  color: #f0f0f0;
+  color: #2c1a0e;
 }
 
 .form-group input,
@@ -261,9 +259,9 @@ body {
   width: 100%;
   padding: 8px 10px;
   border-radius: 6px;
-  border: 1px solid #444444;
-  background-color: #333333;
-  color: #f0f0f0;
+  border: 1px solid #c4a882;
+  background-color: #fff;
+  color: #2c1a0e;
   font-size: 14px;
 }
 
@@ -280,19 +278,18 @@ body {
 }
 
 .submit-btn {
-  background-color: #f5c518;
-  color: #111111;
+  background-color: #33fe18;
+  color: #fff;
   border: none;
   padding: 10px 24px;
   border-radius: 8px;
   cursor: pointer;
   font-size: 15px;
-  font-weight: bold;
 }
 
 .cancel-btn {
-  background-color: #444444;
-  color: #f0f0f0;
+  background-color: #f01707;
+  color: #fff;
   border: none;
   padding: 10px 24px;
   border-radius: 8px;
